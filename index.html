@@ -11,6 +11,17 @@
     <link rel="stylesheet" href="css/tiny-slider.css">
     <link rel="stylesheet" href="css/animate.css">
     <link rel="stylesheet" href="css/style.css">
+    <!-- Di chuyển scripts lên đầu như trong index.php -->
+    <script src="js/jquery3.2.1.min.js" defer=""></script>
+    <script src="js/bootstrap.min.js" defer=""></script>
+    <script src="js/jquery.fancybox.min.js" defer=""></script>
+    <script src="js/toastr.min.js" defer=""></script>
+    <script src="js/social.js" defer=""></script>
+    <script src="js/lazyload.min.js" defer=""></script>
+    <script src="js/wow.js" defer=""></script>
+    <script src="js/tiny-slider.js" defer=""></script>
+    <script src="js/script.js" defer=""></script>
+    <script src="js/cart.js" defer=""></script>
 </head>
 <body class="scrollstyle1">
     <!-- Header -->
@@ -44,7 +55,6 @@
         </div>
     </header>
 
-    <!-- Banner Slider -->
     <section class="py-5 banner-slider wow fadeIn" data-wow-duration="2s">
         <div class="slider-container">
             <div class="tiny-slider" data-axis="horizontal" data-controls="true" data-slide_by="page" data-items="1" data-mouse_drag="true" data-autoplay="true" data-autoplay_button_output="false" data-speed="300" data-nav="true" data-lazyload="true">
@@ -189,32 +199,6 @@
                         <p class="clnau fs16 text-decoration-line-through">350.000.000đ</p>
                         <p class="clnau fs18 fw-bold">342.000.000đ</p>
                     </div>
-                    
-                    <!-- Sản phẩm mẫu 3 -->
-                    <div class="d_pro_item text-center pro_mw">
-                        <a href="chi_tiet_san_pham.html?id=7" title="Đồng hồ Cartier Santos" class="smooth c-img marb-24">
-                            <img class="contain tns-lazy-img" loading="lazy" data-src="images/products/cartier-santos.jpg" alt="Đồng hồ Cartier Santos" title="Đồng hồ Cartier Santos">
-                            <div class="status status--available">Có sẵn</div>
-                        </a>
-                        <h3>
-                            <a href="chi_tiet_san_pham.html?id=7" title="Đồng hồ Cartier Santos" class="smooth hvnau fs15">Đồng hồ Cartier Santos</a>
-                        </h3>
-                        <p class="clnau fs16">180.000.000đ</p>
-                    </div>
-                    
-                    <!-- Sản phẩm mẫu 4 -->
-                    <div class="d_pro_item text-center pro_mw">
-                        <a href="chi_tiet_san_pham.html?id=8" title="Đồng hồ Vacheron Constantin Overseas" class="smooth c-img marb-24">
-                            <img class="contain tns-lazy-img" loading="lazy" data-src="images/products/vacheron-constantin-overseas.jpg" alt="Đồng hồ Vacheron Constantin Overseas" title="Đồng hồ Vacheron Constantin Overseas">
-                            <div class="status status--available">Có sẵn</div>
-                            <div class="status status--discount">-15.000.000đ</div>
-                        </a>
-                        <h3>
-                            <a href="chi_tiet_san_pham.html?id=8" title="Đồng hồ Vacheron Constantin Overseas" class="smooth hvnau fs15">Đồng hồ Vacheron Constantin Overseas</a>
-                        </h3>
-                        <p class="clnau fs16 text-decoration-line-through">650.000.000đ</p>
-                        <p class="clnau fs18 fw-bold">635.000.000đ</p>
-                    </div>
                 </div>
             </div>
         </div>
@@ -256,6 +240,42 @@
         </div>
     </section>
 
+    <!-- Phần danh mục Patek Philippe -->
+    <section class="h_pro_cate py-5 bgfixed rela lazy" data-src="images/anh-nen-richard-mille.jpg">
+        <h2 class="main-title text-center mb-5 text-uppercase wow fadeInUp delay01">
+            <a href="tim_kiem.html?brands[]=2" title="PATEK PHILIPPE" class="smooth hvf3">PATEK PHILIPPE</a>
+        </h2>
+        <div class="d_box_slider rela wow fadeInDown delay03">
+            <div class="container">
+                <div class="slick_spacing arrow_custom text-center tiny-slider" data-axis="horizontal" data-controls="false" data-slide_by="page" data-lazyload="true" data-items="1" data-mouse_drag="true" data-autoplay="true" data-autoplay_button_output="false" data-speed="400" data-nav="false" data-responsive='{"1":{"items":"2"},"480":{"items":"2"},"768":{"items":"2"},"991":{"items":"4"},"1900":{"items":"4"}}'>
+                    <!-- Sản phẩm Patek Philippe 1 -->
+                    <div class="d_pro_item text-center pro_mw">
+                        <a href="chi_tiet_san_pham.html?id=11" title="Đồng hồ Patek Philippe Calatrava" class="smooth c-img marb-24">
+                            <img class="contain tns-lazy-img" loading="lazy" data-src="images/products/patek-philippe-calatrava.jpg" alt="Đồng hồ Patek Philippe Calatrava" title="Đồng hồ Patek Philippe Calatrava">
+                        </a>
+                        <h3>
+                            <a href="chi_tiet_san_pham.html?id=11" title="Đồng hồ Patek Philippe Calatrava" class="smooth hvnau fs15">Đồng hồ Patek Philippe Calatrava</a>
+                        </h3>
+                        <p class="clnau fs16">850.000.000đ</p>
+                    </div>
+                    
+                    <!-- Sản phẩm Patek Philippe 2 -->
+                    <div class="d_pro_item text-center pro_mw">
+                        <a href="chi_tiet_san_pham.html?id=12" title="Đồng hồ Patek Philippe Aquanaut" class="smooth c-img marb-24">
+                            <img class="contain tns-lazy-img" loading="lazy" data-src="images/products/patek-philippe-aquanaut.jpg" alt="Đồng hồ Patek Philippe Aquanaut" title="Đồng hồ Patek Philippe Aquanaut">
+                            <div class="status status--discount">-15.000.000đ</div>
+                        </a>
+                        <h3>
+                            <a href="chi_tiet_san_pham.html?id=12" title="Đồng hồ Patek Philippe Aquanaut" class="smooth hvnau fs15">Đồng hồ Patek Philippe Aquanaut</a>
+                        </h3>
+                        <p class="clnau fs16 text-decoration-line-through">950.000.000đ</p>
+                        <p class="clnau fs18 fw-bold">935.000.000đ</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <!-- Phần tin tức -->
     <section class="h-news pt-1 bg10 pb-md-0 pb-4">
         <p class="main-title text-center my-5 text-uppercase wow fadeInDown">Tin tức mới</p>
@@ -264,7 +284,28 @@
                 <div class="row">
                     <div class="col-lg-4 col-12">
                         <div class="news_cas single-item tiny-slider" id="pro-img" data-axis="horizontal" data-controls="true" data-nav_position="bottom" data-nav_as_thumbnails="false" data-slide_by="page" data-lazyload="true" data-items="1" data-mouse_drag="true" data-autoplay="true" data-autoplay_button_output="false" data-speed="400" data-nav="true">
-                            <!-- Tin tức sẽ được thêm sau -->
+                            <!-- Tin tức mẫu 1 -->
+                            <div class="news-item">
+                                <a href="tin_tuc.html?id=1" class="news-image">
+                                    <img data-src="images/news/news-1.jpg" alt="Tin tức đồng hồ" class="tns-lazy-img">
+                                </a>
+                                <div class="news-content p-3">
+                                    <h3 class="news-title"><a href="tin_tuc.html?id=1">Xu hướng đồng hồ cao cấp 2024</a></h3>
+                                    <p class="news-date">15/08/2024</p>
+                                    <p class="news-excerpt">Khám phá những xu hướng đồng hồ cao cấp mới nhất trong năm 2024...</p>
+                                </div>
+                            </div>
+                            <!-- Tin tức mẫu 2 -->
+                            <div class="news-item">
+                                <a href="tin_tuc.html?id=2" class="news-image">
+                                    <img data-src="images/news/news-2.jpg" alt="Tin tức đồng hồ" class="tns-lazy-img">
+                                </a>
+                                <div class="news-content p-3">
+                                    <h3 class="news-title"><a href="tin_tuc.html?id=2">Cách bảo quản đồng hồ cao cấp</a></h3>
+                                    <p class="news-date">10/08/2024</p>
+                                    <p class="news-excerpt">Những bí quyết giúp bảo quản đồng hồ cao cấp luôn bền đẹp...</p>
+                                </div>
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -308,6 +349,52 @@
             </div>
         </div>
     </footer>
+
+    <!-- Search Popup -->
+    <div class="search-popup" style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background-color: rgba(0,0,0,0.9); z-index: 9999;">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-md-8 col-12">
+                    <div class="quick-search mt-5 p-4 bg-white rounded">
+                        <div class="d-flex justify-content-between align-items-center mb-4">
+                            <h3 class="m-0">Tìm kiếm sản phẩm</h3>
+                            <button class="close-search btn btn-sm btn-danger"><i class="fa fa-times"></i></button>
+                        </div>
+                        <form action="tim_kiem.html" method="get">
+                            <div class="form-group">
+                                <input type="text" name="keyword" class="form-control" placeholder="Nhập từ khóa tìm kiếm...">
+                            </div>
+                            <div class="row">
+                                <div class="col-md-6 col-12 mb-3">
+                                    <h5>Thương hiệu</h5>
+                                    <div class="col_brands">
+                                        <a href="#" data-brand="1" class="d-block mb-2">Rolex</a>
+                                        <a href="#" data-brand="2" class="d-block mb-2">Patek Philippe</a>
+                                        <a href="#" data-brand="3" class="d-block mb-2">Audemars Piguet</a>
+                                        <a href="#" data-brand="4" class="d-block mb-2">Richard Mille</a>
+                                        <a href="#" data-brand="5" class="d-block mb-2">Hublot</a>
+                                    </div>
+                                    <input type="hidden" name="brands[]" id="selected_brand" value="">
+                                </div>
+                                <div class="col-md-6 col-12 mb-3">
+                                    <h5>Khoảng giá</h5>
+                                    <div class="col_price">
+                                        <a href="#" data-price="0-100000000" class="d-block mb-2">Dưới 100 triệu</a>
+                                        <a href="#" data-price="100000000-300000000" class="d-block mb-2">100 - 300 triệu</a>
+                                        <a href="#" data-price="300000000-500000000" class="d-block mb-2">300 - 500 triệu</a>
+                                        <a href="#" data-price="500000000-1000000000" class="d-block mb-2">500 triệu - 1 tỷ</a>
+                                        <a href="#" data-price="1000000000-0" class="d-block mb-2">Trên 1 tỷ</a>
+                                    </div>
+                                    <input type="hidden" name="price_range" id="selected_price" value="">
+                                </div>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-block">Tìm kiếm</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
 
     <!-- Scripts -->
     <script src="js/jquery3.2.1.min.js" defer=""></script>
@@ -370,134 +457,100 @@
             // Handle brand selection
             $('.col_brands a').on('click', function(e) {
                 e.preventDefault();
-                console.log('Brand selected:', $(this).data('brand'));
-                $('.col_brands a').removeClass('active');
-                $(this).addClass('active');
-                $('#selected_brand').val($(this).data('brand'));
+                var brandId = $(this).data('brand');
+                
+                // Toggle active class
+                $(this).toggleClass('active');
+                
+                // Update hidden input with selected brands
+                var selectedBrands = [];
+                $('.col_brands a.active').each(function() {
+                    selectedBrands.push($(this).data('brand'));
+                });
+                
+                $('#selected_brand').val(selectedBrands.join(','));
             });
-
+            
             // Handle price range selection
             $('.col_price a').on('click', function(e) {
                 e.preventDefault();
-                console.log('Price range selected:', $(this).data('price'));
+                
+                // Remove active class from all price ranges
                 $('.col_price a').removeClass('active');
+                
+                // Add active class to selected price range
                 $(this).addClass('active');
+                
+                // Update hidden input with selected price range
                 $('#selected_price').val($(this).data('price'));
+            });
+            
+            // Initialize product sliders
+            if (document.querySelector('.h_pro_cate .tiny-slider')) {
+                var productSliders = document.querySelectorAll('.h_pro_cate .tiny-slider');
+                productSliders.forEach(function(slider) {
+                    tns({
+                        container: slider,
+                        items: 1,
+                        slideBy: 'page',
+                        autoplay: true,
+                        autoplayButtonOutput: false,
+                        speed: 400,
+                        nav: false,
+                        controlsText: [
+                            '<i class="fa fa-angle-left" aria-hidden="true"></i>',
+                            '<i class="fa fa-angle-right" aria-hidden="true"></i>'
+                        ],
+                        lazyload: true,
+                        mouseDrag: true,
+                        responsive: {
+                            1: {
+                                items: 2
+                            },
+                            480: {
+                                items: 2
+                            },
+                            768: {
+                                items: 2
+                            },
+                            991: {
+                                items: 4
+                            },
+                            1900: {
+                                items: 4
+                            }
+                        }
+                    });
+                });
+            }
+            
+            // Initialize news slider
+            if (document.querySelector('.news_cas.tiny-slider')) {
+                var newsSlider = tns({
+                    container: '.news_cas.tiny-slider',
+                    items: 1,
+                    slideBy: 'page',
+                    autoplay: true,
+                    autoplayButtonOutput: false,
+                    speed: 400,
+                    nav: true,
+                    controlsText: [
+                        '<i class="fa fa-angle-left" aria-hidden="true"></i>',
+                        '<i class="fa fa-angle-right" aria-hidden="true"></i>'
+                    ],
+                    lazyload: true,
+                    mouseDrag: true
+                });
+            }
+            
+            // Initialize WOW.js for animations
+            new WOW().init();
+            
+            // Initialize LazyLoad for images
+            var lazyLoadInstance = new LazyLoad({
+                elements_selector: ".lazy"
             });
         });
     </script>
-    <style>
-        .status--discount {
-            background-color: #ff4444;
-            color: white;
-            position: absolute;
-            top: 30px;
-            right: 0;
-            padding: 5px 10px;
-            border-radius: 3px 0 0 3px;
-        }
-
-        .status--new {
-            background-color: #00C851;
-            color: white;
-            position: absolute;
-            top: 0;
-            right: 0;
-            padding: 5px 10px;
-            border-radius: 3px 0 0 3px;
-        }
-
-        .status--available {
-            background-color: #33b5e5;
-            color: white;
-            position: absolute;
-            top: 0;
-            right: 0;
-            padding: 5px 10px;
-            padding: 5px 10px;
-            border-radius: 3px 0 0 3px;
-        }
-
-        .slider-caption {
-            position: absolute;
-            top: 50%;
-            left: 50%;
-            transform: translate(-50%, -50%);
-            text-align: center;
-            color: white;
-            background-color: rgba(0, 0, 0, 0.5);
-            padding: 20px;
-            border-radius: 5px;
-            width: 80%;
-            max-width: 600px;
-        }
-
-        .slider-caption h2 {
-            font-size: 2rem;
-            margin-bottom: 15px;
-        }
-
-        .btn-slider {
-            display: inline-block;
-            background-color: #c8a165;
-            color: white;
-            padding: 10px 20px;
-            border-radius: 3px;
-            margin-top: 15px;
-            transition: all 0.3s ease;
-        }
-
-        .btn-slider:hover {
-            background-color: #a88445;
-            color: white;
-            text-decoration: none;
-        }
-    </style>
-
-    <!-- Search Popup -->
-    <div class="search-popup" style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background-color: rgba(0,0,0,0.9); z-index: 9999;">
-        <div class="container">
-            <div class="row justify-content-center">
-                <div class="col-md-8 col-12">
-                    <div class="quick-search mt-5 p-4 bg-white rounded">
-                        <div class="d-flex justify-content-between align-items-center mb-4">
-                            <h3 class="m-0">Tìm kiếm sản phẩm</h3>
-                            <button class="close-search btn btn-sm btn-danger"><i class="fa fa-times"></i></button>
-                        </div>
-                        <form action="tim_kiem.html" method="get">
-                            <div class="form-group">
-                                <input type="text" name="keyword" class="form-control" placeholder="Nhập từ khóa tìm kiếm...">
-                            </div>
-                            <div class="row">
-                                <div class="col-md-6 col-12 mb-3">
-                                    <h5>Thương hiệu</h5>
-                                    <div class="col_brands">
-                                        <a href="#" data-brand="1" class="d-block mb-2">Rolex</a>
-                                        <a href="#" data-brand="2" class="d-block mb-2">Patek Philippe</a>
-                                        <a href="#" data-brand="3" class="d-block mb-2">Audemars Piguet</a>
-                                        <a href="#" data-brand="4" class="d-block mb-2">Richard Mille</a>
-                                        <a href="#" data-brand="5" class="d-block mb-2">Hublot</a>
-                                    </div>
-                                    <input type="hidden" name="selected_brand" id="selected_brand" value="">
-                                </div>
-                                <div class="col-md-6 col-12 mb-3">
-                                    <h5>Khoảng giá</h5>
-                                    <div class="col_price">
-                                        <a href="#" data-price="0-100000000" class="d-block mb-2">Dưới 100 triệu</a>
-                                        <a href="#" data-price="100000000-300000000" class="d-block mb-2">100 - 300 triệu</a>
-                                        <a href="#" data-price="300000000-500000000" class="d-block mb-2">300 - 500 triệu</a>
-                                        <a href="#" data-price="500000000-1000000000" class="d-block mb-2">500 triệu - 1 tỷ</a>
-                                        <a href="#" data-price="1000000000-0" class="d-block mb-2">Trên 1 tỷ</a>
-                                    </div>
-                                    <input type="hidden" name="selected_price" id="selected_price" value="">
-                                </div>
-                            </div>
-                            <button type="submit" class="btn btn-primary btn-block">Tìm kiếm</button>
-                        </form>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
 </body>
 </html>
