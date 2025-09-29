@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html itemscope="" itemtype="http://schema.org/WebPage" lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop Đồng Hồ Cao Cấp</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/font-awesome.min.css">
+    <link rel="stylesheet" href="css/jquery.fancybox.min.css">
+    <link rel="stylesheet" href="css/toastr.min.css">
+    <link rel="stylesheet" href="css/tiny-slider.css">
+    <link rel="stylesheet" href="css/animate.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="scrollstyle1">
+    <!-- Header -->
+    <header class="main-header">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-3">
+                    <a href="index.html" class="logo">
+                        <img src="images/logo.png" alt="Shop Đồng Hồ">
+                    </a>
+                </div>
+                <div class="col-md-6">
+                    <nav class="main-nav">
+                        <ul>
+                            <li><a href="index.html">Trang chủ</a></li>
+                            <li><a href="tim_kiem.html">Sản phẩm</a></li>
+                            <li><a href="hang_moi.html">Hàng mới</a></li>
+                            <li><a href="hang_co_san.html">Có sẵn</a></li>
+                            <li><a href="lien_he.html">Liên hệ</a></li>
+                        </ul>
+                    </nav>
+                </div>
+                <div class="col-md-3 text-right">
+                    <div class="header-actions">
+                        <a href="#" class="d_seach_btn"><i class="fa fa-search"></i></a>
+                        <a href="gio_hang.html"><i class="fa fa-shopping-cart"></i> <span class="cart-count">0</span></a>
+                        <a href="tai_khoan.html"><i class="fa fa-user"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Banner Slider -->
+    <section class="py-5 banner-slider wow fadeIn" data-wow-duration="2s">
+        <div class="slider-container">
+            <div class="tiny-slider" data-axis="horizontal" data-controls="true" data-slide_by="page" data-items="1" data-mouse_drag="true" data-autoplay="true" data-autoplay_button_output="false" data-speed="300" data-nav="true" data-lazyload="true">
+                <div class="item">
+                    <img data-src="images/anh-slide-1.jpg" alt="Boss Luxury Watch Banner 1" class="img-responsive tns-lazy-img">
+                    <div class="slider-caption">
+                        <h2>Bộ Sưu Tập Đồng Hồ Cao Cấp</h2>
+                        <p>Khám phá những mẫu đồng hồ đẳng cấp từ các thương hiệu hàng đầu thế giới</p>
+                        <a href="tim_kiem.html" class="btn-slider">Xem sản phẩm</a>
+                    </div>
+                </div>
+                <div class="item">
+                    <img data-src="images/anh-slide-3.jpg" alt="Boss Luxury Watch Banner 2" class="img-responsive tns-lazy-img">
+                    <div class="slider-caption">
+                        <h2>Đồng Hồ Chính Hãng 100%</h2>
+                        <p>Cam kết về chất lượng và nguồn gốc xuất xứ rõ ràng</p>
+                        <a href="tim_kiem.html" class="btn-slider">Xem sản phẩm</a>
+                    </div>
+                </div>
+                <div class="item">
+                    <img data-src="images/anh-slide-4.jpg" alt="Boss Luxury Watch Banner 3" class="img-responsive tns-lazy-img">
+                    <div class="slider-caption">
+                        <h2>Dịch Vụ Trao Đổi & Ký Gửi</h2>
+                        <p>Giải pháp mua bán, trao đổi đồng hồ cao cấp uy tín hàng đầu Việt Nam</p>
+                        <a href="tim_kiem.html" class="btn-slider">Xem sản phẩm</a>
+                    </div>
+                </div>
+                <div class="item">
+                    <img data-src="images/anh-slide-1.jpg" alt="Boss Luxury Watch Banner 1" class="img-responsive tns-lazy-img">
+                    <div class="slider-caption">
+                        <h2>Bộ Sưu Tập Đồng Hồ Cao Cấp</h2>
+                        <p>Khám phá những mẫu đồng hồ đẳng cấp từ các thương hiệu hàng đầu thế giới</p>
+                        <a href="tim_kiem.html" class="btn-slider">Xem sản phẩm</a>
+                    </div>
+                </div>
+                <div class="item">
+                    <img data-src="images/anh-slide-3.jpg" alt="Boss Luxury Watch Banner 2" class="img-responsive tns-lazy-img">
+                    <div class="slider-caption">
+                        <h2>Đồng Hồ Chính Hãng 100%</h2>
+                        <p>Cam kết về chất lượng và nguồn gốc xuất xứ rõ ràng</p>
+                        <a href="tim_kiem.html" class="btn-slider">Xem sản phẩm</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Phần sản phẩm mới nhất -->
+    <section class="h_pro_cate py-5 bgfixed rela lazy" data-src="images/anh-nen-pp.jpg">
+        <h2 class="main-title text-center mb-5 text-uppercase wow fadeInUp delay01">
+            <a href="hang_moi.html" title="ĐỒNG HỒ MỚI NHẤT" class="smooth hvf3">ĐỒNG HỒ MỚI NHẤT</a>
+        </h2>
+        <div class="d_box_slider rela wow fadeInDown delay03">
+            <div class="container">
+                <div class="slick_spacing arrow_custom text-center tiny-slider" data-axis="horizontal" data-controls="false" data-slide_by="page" data-lazyload="true" data-items="1" data-mouse_drag="true" data-autoplay="true" data-autoplay_button_output="false" data-speed="400" data-nav="false" data-responsive='{"1":{"items":"2"},"480":{"items":"2"},"768":{"items":"2"},"991":{"items":"4"},"1900":{"items":"4"}}'>
+                    <!-- Sản phẩm mẫu 1 -->
+                    <div class="d_pro_item text-center pro_mw">
+                        <a href="chi_tiet_san_pham.html?id=1" title="Đồng hồ Rolex Datejust 41" class="smooth c-img marb-24">
+                            <img class="contain tns-lazy-img" loading="lazy" data-src="images/products/rolex-datejust-41.jpg" alt="Đồng hồ Rolex Datejust 41" title="Đồng hồ Rolex Datejust 41">
+                            <div class="status status--new">New</div>
+                            <div class="status status--discount">-5.000.000đ</div>
+                        </a>
+                        <h3>
+                            <a href="chi_tiet_san_pham.html?id=1" title="Đồng hồ Rolex Datejust 41" class="smooth hvnau fs15">Đồng hồ Rolex Datejust 41</a>
+                        </h3>
+                        <p class="clnau fs16 text-decoration-line-through">250.000.000đ</p>
+                        <p class="clnau fs18 fw-bold">245.000.000đ</p>
+                    </div>
+                    
+                    <!-- Sản phẩm mẫu 2 -->
+                    <div class="d_pro_item text-center pro_mw">
+                        <a href="chi_tiet_san_pham.html?id=2" title="Đồng hồ Patek Philippe Nautilus" class="smooth c-img marb-24">
+                            <img class="contain tns-lazy-img" loading="lazy" data-src="images/products/patek-philippe-nautilus.jpg" alt="Đồng hồ Patek Philippe Nautilus" title="Đồng hồ Patek Philippe Nautilus">
+                            <div class="status status--new">New</div>
+                        </a>
+                        <h3>
+                            <a href="chi_tiet_san_pham.html?id=2" title="Đồng hồ Patek Philippe Nautilus" class="smooth hvnau fs15">Đồng hồ Patek Philippe Nautilus</a>
+                        </h3>
+                        <p class="clnau fs16">1.200.000.000đ</p>
+                    </div>
+                    
+                    <!-- Sản phẩm mẫu 3 -->
+                    <div class="d_pro_item text-center pro_mw">
+                        <a href="chi_tiet_san_pham.html?id=3" title="Đồng hồ Audemars Piguet Royal Oak" class="smooth c-img marb-24">
+                            <img class="contain tns-lazy-img" loading="lazy" data-src="images/products/audemars-piguet-royal-oak.jpg" alt="Đồng hồ Audemars Piguet Royal Oak" title="Đồng hồ Audemars Piguet Royal Oak">
+                            <div class="status status--new">New</div>
+                            <div class="status status--discount">-10.000.000đ</div>
+                        </a>
+                        <h3>
+                            <a href="chi_tiet_san_pham.html?id=3" title="Đồng hồ Audemars Piguet Royal Oak" class="smooth hvnau fs15">Đồng hồ Audemars Piguet Royal Oak</a>
+                        </h3>
+                        <p class="clnau fs16 text-decoration-line-through">800.000.000đ</p>
+                        <p class="clnau fs18 fw-bold">790.000.000đ</p>
+                    </div>
+                    
+                    <!-- Sản phẩm mẫu 4 -->
+                    <div class="d_pro_item text-center pro_mw">
+                        <a href="chi_tiet_san_pham.html?id=4" title="Đồng hồ Richard Mille RM 35-02" class="smooth c-img marb-24">
+                            <img class="contain tns-lazy-img" loading="lazy" data-src="images/products/richard-mille-rm-35-02.jpg" alt="Đồng hồ Richard Mille RM 35-02" title="Đồng hồ Richard Mille RM 35-02">
+                            <div class="status status--new">New</div>
+                        </a>
+                        <h3>
+                            <a href="chi_tiet_san_pham.html?id=4" title="Đồng hồ Richard Mille RM 35-02" class="smooth hvnau fs15">Đồng hồ Richard Mille RM 35-02</a>
+                        </h3>
+                        <p class="clnau fs16">3.500.000.000đ</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Phần sản phẩm có sẵn -->
+    <section class="h_pro_cate py-5 bgfixed rela lazy" data-src="images/anh-nen-richard-mille.jpg">
+        <h2 class="main-title text-center mb-5 text-uppercase wow fadeInUp delay01">
+            <a href="hang_co_san.html" title="ĐỒNG HỒ CÓ SẴN" class="smooth hvf3">ĐỒNG HỒ CÓ SẴN</a>
+        </h2>
+        <div class="d_box_slider rela wow fadeInDown delay03">
+            <div class="container">
+                <div class="slick_spacing arrow_custom text-center tiny-slider" data-axis="horizontal" data-controls="false" data-slide_by="page" data-lazyload="true" data-items="1" data-mouse_drag="true" data-autoplay="true" data-autoplay_button_output="false" data-speed="400" data-nav="false" data-responsive='{"1":{"items":"2"},"480":{"items":"2"},"768":{"items":"2"},"991":{"items":"4"},"1900":{"items":"4"}}'>
+                    <!-- Sản phẩm mẫu 1 -->
+                    <div class="d_pro_item text-center pro_mw">
+                        <a href="chi_tiet_san_pham.html?id=5" title="Đồng hồ Omega Seamaster" class="smooth c-img marb-24">
+                            <img class="contain tns-lazy-img" loading="lazy" data-src="images/products/omega-seamaster.jpg" alt="Đồng hồ Omega Seamaster" title="Đồng hồ Omega Seamaster">
+                            <div class="status status--available">Có sẵn</div>
+                        </a>
+                        <h3>
+                            <a href="chi_tiet_san_pham.html?id=5" title="Đồng hồ Omega Seamaster" class="smooth hvnau fs15">Đồng hồ Omega Seamaster</a>
+                        </h3>
+                        <p class="clnau fs16">120.000.000đ</p>
+                    </div>
+                    
+                    <!-- Sản phẩm mẫu 2 -->
+                    <div class="d_pro_item text-center pro_mw">
+                        <a href="chi_tiet_san_pham.html?id=6" title="Đồng hồ Hublot Big Bang" class="smooth c-img marb-24">
+                            <img class="contain tns-lazy-img" loading="lazy" data-src="images/products/hublot-big-bang.jpg" alt="Đồng hồ Hublot Big Bang" title="Đồng hồ Hublot Big Bang">
+                            <div class="status status--available">Có sẵn</div>
+                            <div class="status status--discount">-8.000.000đ</div>
+                        </a>
+                        <h3>
+                            <a href="chi_tiet_san_pham.html?id=6" title="Đồng hồ Hublot Big Bang" class="smooth hvnau fs15">Đồng hồ Hublot Big Bang</a>
+                        </h3>
+                        <p class="clnau fs16 text-decoration-line-through">350.000.000đ</p>
+                        <p class="clnau fs18 fw-bold">342.000.000đ</p>
+                    </div>
+                    
+                    <!-- Sản phẩm mẫu 3 -->
+                    <div class="d_pro_item text-center pro_mw">
+                        <a href="chi_tiet_san_pham.html?id=7" title="Đồng hồ Cartier Santos" class="smooth c-img marb-24">
+                            <img class="contain tns-lazy-img" loading="lazy" data-src="images/products/cartier-santos.jpg" alt="Đồng hồ Cartier Santos" title="Đồng hồ Cartier Santos">
+                            <div class="status status--available">Có sẵn</div>
+                        </a>
+                        <h3>
+                            <a href="chi_tiet_san_pham.html?id=7" title="Đồng hồ Cartier Santos" class="smooth hvnau fs15">Đồng hồ Cartier Santos</a>
+                        </h3>
+                        <p class="clnau fs16">180.000.000đ</p>
+                    </div>
+                    
+                    <!-- Sản phẩm mẫu 4 -->
+                    <div class="d_pro_item text-center pro_mw">
+                        <a href="chi_tiet_san_pham.html?id=8" title="Đồng hồ Vacheron Constantin Overseas" class="smooth c-img marb-24">
+                            <img class="contain tns-lazy-img" loading="lazy" data-src="images/products/vacheron-constantin-overseas.jpg" alt="Đồng hồ Vacheron Constantin Overseas" title="Đồng hồ Vacheron Constantin Overseas">
+                            <div class="status status--available">Có sẵn</div>
+                            <div class="status status--discount">-15.000.000đ</div>
+                        </a>
+                        <h3>
+                            <a href="chi_tiet_san_pham.html?id=8" title="Đồng hồ Vacheron Constantin Overseas" class="smooth hvnau fs15">Đồng hồ Vacheron Constantin Overseas</a>
+                        </h3>
+                        <p class="clnau fs16 text-decoration-line-through">650.000.000đ</p>
+                        <p class="clnau fs18 fw-bold">635.000.000đ</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Phần danh mục Rolex -->
+    <section class="h_pro_cate py-5 bgfixed rela lazy" data-src="images/anh-nen-richard-mille.jpg">
+        <h2 class="main-title text-center mb-5 text-uppercase wow fadeInUp delay01">
+            <a href="tim_kiem.html?brands[]=1" title="ROLEX" class="smooth hvf3">ROLEX</a>
+        </h2>
+        <div class="d_box_slider rela wow fadeInDown delay03">
+            <div class="container">
+                <div class="slick_spacing arrow_custom text-center tiny-slider" data-axis="horizontal" data-controls="false" data-slide_by="page" data-lazyload="true" data-items="1" data-mouse_drag="true" data-autoplay="true" data-autoplay_button_output="false" data-speed="400" data-nav="false" data-responsive='{"1":{"items":"2"},"480":{"items":"2"},"768":{"items":"2"},"991":{"items":"4"},"1900":{"items":"4"}}'>
+                    <!-- Sản phẩm Rolex 1 -->
+                    <div class="d_pro_item text-center pro_mw">
+                        <a href="chi_tiet_san_pham.html?id=9" title="Đồng hồ Rolex Submariner" class="smooth c-img marb-24">
+                            <img class="contain tns-lazy-img" loading="lazy" data-src="images/products/rolex-submariner.jpg" alt="Đồng hồ Rolex Submariner" title="Đồng hồ Rolex Submariner">
+                        </a>
+                        <h3>
+                            <a href="chi_tiet_san_pham.html?id=9" title="Đồng hồ Rolex Submariner" class="smooth hvnau fs15">Đồng hồ Rolex Submariner</a>
+                        </h3>
+                        <p class="clnau fs16">320.000.000đ</p>
+                    </div>
+                    
+                    <!-- Sản phẩm Rolex 2 -->
+                    <div class="d_pro_item text-center pro_mw">
+                        <a href="chi_tiet_san_pham.html?id=10" title="Đồng hồ Rolex GMT-Master II" class="smooth c-img marb-24">
+                            <img class="contain tns-lazy-img" loading="lazy" data-src="images/products/rolex-gmt-master-ii.jpg" alt="Đồng hồ Rolex GMT-Master II" title="Đồng hồ Rolex GMT-Master II">
+                            <div class="status status--discount">-12.000.000đ</div>
+                        </a>
+                        <h3>
+                            <a href="chi_tiet_san_pham.html?id=10" title="Đồng hồ Rolex GMT-Master II" class="smooth hvnau fs15">Đồng hồ Rolex GMT-Master II</a>
+                        </h3>
+                        <p class="clnau fs16 text-decoration-line-through">380.000.000đ</p>
+                        <p class="clnau fs18 fw-bold">368.000.000đ</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Phần tin tức -->
+    <section class="h-news pt-1 bg10 pb-md-0 pb-4">
+        <p class="main-title text-center my-5 text-uppercase wow fadeInDown">Tin tức mới</p>
+        <div class="news_and_events rela zindex1 wow slideInUp delay03">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-4 col-12">
+                        <div class="news_cas single-item tiny-slider" id="pro-img" data-axis="horizontal" data-controls="true" data-nav_position="bottom" data-nav_as_thumbnails="false" data-slide_by="page" data-lazyload="true" data-items="1" data-mouse_drag="true" data-autoplay="true" data-autoplay_button_output="false" data-speed="400" data-nav="true">
+                            <!-- Tin tức sẽ được thêm sau -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg10 py-5">
+        <div class="container">
+            <div class="row mb-4">
+                <div class="col-lg-6 col-md-6 col-12 order-1 mb-4 wow fadeInUp">
+                    <span class="fs18 lora clnau text-uppercase">Hộ Kinh Doanh Nguyễn Quốc Thành</span>
+                    <p>MSHKD: 8401387172-001 do UBND Quận Hoàn Kiếm cấp ngày 16 tháng 08 năm 2024</p>
+                    <p><i class="fa fa-map-marker"></i> Hà Nội: 60 Ngô Quyền, P. Hàng Bài, Q. Hoàn Kiếm, TP. Hà Nội</p>
+                    <p>Hotline Tư Vấn: <a href="tel:0889.60.60.60" rel="nofollow" title="0889.60.60.60" class="smooth hvnau">0889.60.60.60</a></p>
+                    <p>Email: <a href="mailto:bossluxury.vn@gmail.com" rel="nofollow" title="bossluxury.vn@gmail.com" class="smooth hvnau">bossluxury.vn@gmail.com</a></p>
+                </div>
+                <div class="col-lg-3 col-md-3 col-12 order-2 mb-4">
+                    <h3 class="footer-title fs18 lora clnau text-uppercase mb-4">Liên kết</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Trang chủ</a></li>
+                        <li><a href="gioi_thieu.html">Giới thiệu</a></li>
+                        <li><a href="tim_kiem.html">Sản phẩm</a></li>
+                        <li><a href="lien_he.html">Liên hệ</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-3 col-12 order-3 mb-4">
+                    <h3 class="footer-title fs18 lora clnau text-uppercase mb-4">Kết nối</h3>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fa fa-facebook"></i> Facebook</a>
+                        <a href="#" class="social-link"><i class="fa fa-instagram"></i> Instagram</a>
+                        <a href="#" class="social-link"><i class="fa fa-youtube"></i> Youtube</a>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-12 text-center">
+                    <p class="mb-0">© 2024 Shop Đồng Hồ Cao Cấp. Tất cả quyền được bảo lưu.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/jquery3.2.1.min.js" defer=""></script>
+    <script src="js/bootstrap.min.js" defer=""></script>
+    <script src="js/jquery.fancybox.min.js" defer=""></script>
+    <script src="js/toastr.min.js" defer=""></script>
+    <script src="js/social.js" defer=""></script>
+    <script src="js/lazyload.min.js" defer=""></script>
+    <script src="js/wow.js" defer=""></script>
+    <script src="js/tiny-slider.js" defer=""></script>
+    <script src="js/script.js" defer=""></script>
+    <script src="js/cart.js" defer=""></script>
+    
+    <script>
+        // Banner slider initialization
+        document.addEventListener('DOMContentLoaded', function() {
+            if (document.querySelector('.banner-slider .tiny-slider')) {
+                var bannerSlider = tns({
+                    container: '.banner-slider .tiny-slider',
+                    items: 1,
+                    slideBy: 'page',
+                    autoplay: true,
+                    autoplayButtonOutput: false,
+                    speed: 400,
+                    nav: true,
+                    controlsText: [
+                        '<i class="fa fa-angle-left" aria-hidden="true"></i>',
+                        '<i class="fa fa-angle-right" aria-hidden="true"></i>'
+                    ],
+                    lazyload: true,
+                    mouseDrag: true,
+                    responsive: {
+                        0: {
+                            items: 1
+                        }
+                    }
+                });
+            }
+        });
+    </script>
+    <script>
+        $(document).ready(function() {
+            console.log('Header script loaded');
+            
+            // Add click handler for search button
+            $('.d_seach_btn').on('click', function(e) {
+                e.preventDefault();
+                $('.search-popup').fadeIn(300);
+                $('body').css('overflow', 'hidden');
+                $('.quick-search input').focus();
+            });
+
+            // Close popup handlers
+            $('.close-search').on('click', function() {
+                console.log('Close button clicked');
+                $('.search-popup').fadeOut(300);
+                $('body').css('overflow', '');
+            });
+
+            // Handle brand selection
+            $('.col_brands a').on('click', function(e) {
+                e.preventDefault();
+                console.log('Brand selected:', $(this).data('brand'));
+                $('.col_brands a').removeClass('active');
+                $(this).addClass('active');
+                $('#selected_brand').val($(this).data('brand'));
+            });
+
+            // Handle price range selection
+            $('.col_price a').on('click', function(e) {
+                e.preventDefault();
+                console.log('Price range selected:', $(this).data('price'));
+                $('.col_price a').removeClass('active');
+                $(this).addClass('active');
+                $('#selected_price').val($(this).data('price'));
+            });
+        });
+    </script>
+    <style>
+        .status--discount {
+            background-color: #ff4444;
+            color: white;
+            position: absolute;
+            top: 30px;
+            right: 0;
+            padding: 5px 10px;
+            border-radius: 3px 0 0 3px;
+        }
+
+        .status--new {
+            background-color: #00C851;
+            color: white;
+            position: absolute;
+            top: 0;
+            right: 0;
+            padding: 5px 10px;
+            border-radius: 3px 0 0 3px;
+        }
+
+        .status--available {
+            background-color: #33b5e5;
+            color: white;
+            position: absolute;
+            top: 0;
+            right: 0;
+            padding: 5px 10px;
+            padding: 5px 10px;
+            border-radius: 3px 0 0 3px;
+        }
+
+        .slider-caption {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            text-align: center;
+            color: white;
+            background-color: rgba(0, 0, 0, 0.5);
+            padding: 20px;
+            border-radius: 5px;
+            width: 80%;
+            max-width: 600px;
+        }
+
+        .slider-caption h2 {
+            font-size: 2rem;
+            margin-bottom: 15px;
+        }
+
+        .btn-slider {
+            display: inline-block;
+            background-color: #c8a165;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 3px;
+            margin-top: 15px;
+            transition: all 0.3s ease;
+        }
+
+        .btn-slider:hover {
+            background-color: #a88445;
+            color: white;
+            text-decoration: none;
+        }
+    </style>
+
+    <!-- Search Popup -->
+    <div class="search-popup" style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background-color: rgba(0,0,0,0.9); z-index: 9999;">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-md-8 col-12">
+                    <div class="quick-search mt-5 p-4 bg-white rounded">
+                        <div class="d-flex justify-content-between align-items-center mb-4">
+                            <h3 class="m-0">Tìm kiếm sản phẩm</h3>
+                            <button class="close-search btn btn-sm btn-danger"><i class="fa fa-times"></i></button>
+                        </div>
+                        <form action="tim_kiem.html" method="get">
+                            <div class="form-group">
+                                <input type="text" name="keyword" class="form-control" placeholder="Nhập từ khóa tìm kiếm...">
+                            </div>
+                            <div class="row">
+                                <div class="col-md-6 col-12 mb-3">
+                                    <h5>Thương hiệu</h5>
+                                    <div class="col_brands">
+                                        <a href="#" data-brand="1" class="d-block mb-2">Rolex</a>
+                                        <a href="#" data-brand="2" class="d-block mb-2">Patek Philippe</a>
+                                        <a href="#" data-brand="3" class="d-block mb-2">Audemars Piguet</a>
+                                        <a href="#" data-brand="4" class="d-block mb-2">Richard Mille</a>
+                                        <a href="#" data-brand="5" class="d-block mb-2">Hublot</a>
+                                    </div>
+                                    <input type="hidden" name="selected_brand" id="selected_brand" value="">
+                                </div>
+                                <div class="col-md-6 col-12 mb-3">
+                                    <h5>Khoảng giá</h5>
+                                    <div class="col_price">
+                                        <a href="#" data-price="0-100000000" class="d-block mb-2">Dưới 100 triệu</a>
+                                        <a href="#" data-price="100000000-300000000" class="d-block mb-2">100 - 300 triệu</a>
+                                        <a href="#" data-price="300000000-500000000" class="d-block mb-2">300 - 500 triệu</a>
+                                        <a href="#" data-price="500000000-1000000000" class="d-block mb-2">500 triệu - 1 tỷ</a>
+                                        <a href="#" data-price="1000000000-0" class="d-block mb-2">Trên 1 tỷ</a>
+                                    </div>
+                                    <input type="hidden" name="selected_price" id="selected_price" value="">
+                                </div>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-block">Tìm kiếm</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
